@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/q2-nova/qemu.git",
-  "commit": "8e082e052da25320cccd7356e0a441b863b38879",
+  "commit": "449ba0ee3fe0efe53d07b80e19b3497801ee26b8",
   "runner": "ubuntu-24.04",
   "targets": ["mipsel-softmmu", "mipsel-linux-user"],
   "packages": [
